@@ -83,7 +83,7 @@ EOF
 # @internal
 __setup() {
     test="0"
-    part="-1"
+    part="0"
 
     local -a gopts
     gopts=(
@@ -190,7 +190,7 @@ main() {
 
     case "${part}" in
     0)
-        both "${input_file}" \
+        both < "${input_file}" \
             || return 1
         ;;
     1)
